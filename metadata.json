@@ -1,0 +1,6 @@
+{
+  "name": "Calculator",
+  "description": "A premium, industry-level calculator with standard and scientific modes, a fluid theme system, rich history tracking, custom precision controls, and an elegant, tactile user experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
